@@ -1,7 +1,7 @@
 import pandas as pd
 import matplotlib.pyplot as plt
 
-df = pd.read_csv('/home/khwaish-garg/Desktop/DA/ASSN-1/M25_DA_A1_Dataset1.csv')
+df = pd.read_csv('M25_DA_A1_Dataset1.csv')
 
 edu_counts = df['Education'].value_counts()
 print(edu_counts)

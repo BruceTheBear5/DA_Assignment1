@@ -2,7 +2,7 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-df = pd.read_csv('/home/khwaish-garg/Desktop/DA/ASSN-1/M25_DA_A1_Dataset1.csv')
+df = pd.read_csv('M25_DA_A1_Dataset1.csv')
 df.columns = df.columns.str.strip()
 
 df['Age'] = pd.to_numeric(df['Age'], errors='coerce')
